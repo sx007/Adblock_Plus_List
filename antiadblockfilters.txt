@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: NlqV0IojjBC12fz/tmd41w
-! Version: 202612200321
+! Checksum: 5P+FRotBK0zzezjnNXM8qA
+! Version: 202612210341
 ! Title: Adblock Warning Removal List
-! Last modified: 20 Dec 2026 03:21 UTC
+! Last modified: 21 Dec 2026 03:41 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/antiadblockfilters
 ! Licence: https://easylist.to/pages/licence.html
