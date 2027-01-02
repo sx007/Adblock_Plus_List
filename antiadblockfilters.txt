@@ -1,8 +1,8 @@
 [Adblock Plus 2.0]
-! Checksum: YqqE26DwLSFRfG3ah9ODlQ
-! Version: 202701010502
+! Checksum: zhCS0DUH6JnOUJVH82XWGw
+! Version: 202701020431
 ! Title: Adblock Warning Removal List
-! Last modified: 01 Jan 2027 05:02 UTC
+! Last modified: 02 Jan 2027 04:31 UTC
 ! Expires: 1 days (update frequency)
 ! Homepage: https://github.com/easylist/antiadblockfilters
 ! Licence: https://easylist.to/pages/licence.html
@@ -2787,6 +2787,9 @@ ot-boutique.fr#@##publicite
 iwin.com#@##sponsorText
 fairytailmx.com#@##sponsored-ad
 hypebeast.com,hypebeast.kr#@#.ad-blocked
+lequipe.fr#@#.ad-slot
+lequipe.fr#@#.ad-unit:not(.textads)
+lequipe.fr#@#.ad-wrapper
 forum.virtualdjing.com#@#.adFrame
 japscan.lol#@#.ad_slot
 gamaniak.com#@#.adsbygoogle
